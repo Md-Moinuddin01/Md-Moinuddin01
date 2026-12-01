@@ -64,7 +64,7 @@ moinuddin@github:~$ status --current
 [LEARNING]  Web3, system design, smart contracts, and DevOps
 [LEADING]   Ajinava Edge
 [EXPLORING] Computer vision and decentralized applications
-[OPEN TO]   Collaboration, hackathons, and open source
+[OPEN TO]   Collaboration, hackathons, web3 meetups and open source
 ```
 
 ```bash
